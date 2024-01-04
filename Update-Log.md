@@ -1,4 +1,4 @@
-| _____________ | Website Version | Task | User | Comments / Desc| Attachment | Status |
+| ========<br>Date<br>======== | ======<br>Website Version<br>====== | =============<br>Task<br>============= | ========<br>User<br>======== | =================================================<br>Comments / Desc<br>================================================= | ===<br>Link<br>=== | ====<br>Status<br>==== |
 | :---: | :---: | :--- | :---: | :--- | :---: | :---: |
 | 10 / 17 / 23 | 101723a beta | Created Rows | N4-Studios | * | * | ✔️ |
 | 10 / 17 / 23 | 101723b beta | Added Placeholder Content | N4-Studios | * | * | ✔️ |
