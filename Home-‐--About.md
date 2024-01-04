@@ -7,7 +7,7 @@ This page was embedded from the [ABOUT US PAGE](https://spectronindustries.com/A
 ### History
 Spectron Industries was created in early 2022 to advance technology for a better tomorrow.
 
-***`
+***
 
 ### The Crew
 * Aaron Woodland <details><summary>Founder</summary>Aaron Woodland is the CEO of Spectron Industries. He created Spectron Industries in early 2022 to advance technology for a better tomorrow. <br> 
