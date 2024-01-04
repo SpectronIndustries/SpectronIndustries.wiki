@@ -1,4 +1,3 @@
-# Website Versions (Update Log)
 | Date | Website Version | Task | User | Comments / Desc| Attachment | Status |
 | :---: | :---: | :--- | :---: | :--- | :---: | :---: |
 | 10 / 17 / 23 | 101723a beta | Created Rows | N4-Studios | * | * | ✔️ |
