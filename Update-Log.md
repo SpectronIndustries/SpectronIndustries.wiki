@@ -19,6 +19,7 @@
 | 12 / 15 / 23 | 121523a beta | The Content is now fixed! | N4-Studios | Credit to Miranda Hansen for some help on the math | * | ✔️ |
 | 12 / 25 / 23 | 122523b beta | Added Legacy version of website | N4-Studios | I did this so that we can take down the Replit version Reason: (Google Indexing Bug). | [🔗](https://github.com/darthluke04/SpectronIndustries/issues/2#issue-2065052818) | ❌  |
 | 01 / 04 / 24 | 010424a beta | Added Issues, Wiki, and Readme | N4-Studios | * | * | ✔️ |
+| 01 / 04 / 24 | 010424b beta | Worked on the Google Indexing issue | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/issues/2#issue-2065052818) | ✔️ |
 <!---
 | * | * | * | * | * | * | * |
 -->
