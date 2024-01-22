@@ -26,7 +26,8 @@
 | 01 / 21 / 24 | 012124b | Changed Quote | Spectron Industries | Updated the About Us page again centering the quote | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/047fc24a78bbe5c396e675a53a0ccaeb3b77884b) | ✔️ |
 | 01 / 21 / 24 | 012124c | Update index.html | Spectron Industries | Changed the background to the render | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/73fbe95f2bd3b10888932908bc838fb3726441d4) | ✔️ |
 | 01 / 21 / 24 | 012124d | Update index.html | Spectron Industries | Updated the About Us page | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/c9f2806c8330b7d72ba875cbed990ab5f1b94483) | ✔️ |
-| 01 / 21 / 24 | 012124a | Added products page | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/4909782b79373e4aa94ddd488a84f33f69d40279) | ✔️ |
+| 01 / 21 / 24 | 012124e | Added products page | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/4909782b79373e4aa94ddd488a84f33f69d40279) | ✔️ |
+| 01 / 21 / 24 | 012124f | Fixed Aite Product | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/e025f70aaec46a5e1a85d262d58f67069275ec77) | ✔️ |
 <!---
 | * | * | * | * | * | * | * |
 -->
