@@ -14,6 +14,5 @@ Spectron Industries was created in early 2022 to advance technology for a better
 "Don't worry about what you have done, or what you will do, but rather focus on what you are doing."</details>
 * Aaron's Dad <details><summary>Co - Founder</summary></details>
 * Nathan Campbell <details><summary>Head of Operations</summary></details>
-* Miles Heitz <details><summary>Head Programmer</summary></details>
 * Matthew Christanson <details><summary>Head Designer</summary></details>
-* Luke Nielsen (N4 Studios) <details><summary>Programmer</summary>- Created spectronindustries.com <br> - Head programmer for [Aite Display V.01](https://spectronindustries.com/MoreProjects/) <br> </details>
+* Luke Nielsen (N4 Studios) <details><summary>Head Programmer</summary>- Created spectronindustries.com <br> - Head programmer for [Aite Display V.01](https://spectronindustries.com/MoreProjects/) <br> </details>
