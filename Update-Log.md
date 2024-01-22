@@ -20,6 +20,13 @@
 | 12 / 25 / 23 | 122523b beta | Added Legacy version of website | N4-Studios | I did this so that we can take down the Replit version Reason: (Google Indexing Bug). | [🔗](https://github.com/darthluke04/SpectronIndustries/issues/2#issue-2065052818) | ❌  |
 | 01 / 04 / 24 | 010424a beta | Added Issues, Wiki, and Readme | N4-Studios | * | * | ✔️ |
 | 01 / 04 / 24 | 010424b beta | Worked on the Google Indexing issue | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/issues/2#issue-2065052818) | ✔️ |
+| 01 / 14 / 24 | 011424a | Added Craigs Photo and changed Aarons | Spectron Industries | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/e6da18bb25a11ee7f16c23c2e9b92ca8200ff312) | ✔️ |
+| 01 / 15 / 24 | 011524a | Fixed the Photos of Craig and Aaron | Spectron Industries | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/af61353f1f607c4690f01f0a81be166d484246f8) | ✔️ |
+| 01 / 21 / 24 | 012124a | Update index.html | Spectron Industries | Updated the About Us page | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/c9f2806c8330b7d72ba875cbed990ab5f1b94483) | ✔️ |
+| 01 / 21 / 24 | 012124b | Changed Quote | Spectron Industries | Updated the About Us page again centering the quote | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/047fc24a78bbe5c396e675a53a0ccaeb3b77884b) | ✔️ |
+| 01 / 21 / 24 | 012124c | Update index.html | Spectron Industries | Changed the background to the render | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/73fbe95f2bd3b10888932908bc838fb3726441d4) | ✔️ |
+| 01 / 21 / 24 | 012124d | Update index.html | Spectron Industries | Updated the About Us page | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/c9f2806c8330b7d72ba875cbed990ab5f1b94483) | ✔️ |
+| 01 / 21 / 24 | 012124a | Added products page | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/4909782b79373e4aa94ddd488a84f33f69d40279) | ✔️ |
 <!---
 | * | * | * | * | * | * | * |
 -->
