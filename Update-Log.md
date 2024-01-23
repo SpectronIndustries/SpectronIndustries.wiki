@@ -28,6 +28,10 @@
 | 01 / 21 / 24 | 012124d | Update index.html | Spectron Industries | Updated the About Us page | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/c9f2806c8330b7d72ba875cbed990ab5f1b94483) | ✔️ |
 | 01 / 21 / 24 | 012124e | Added products page | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/4909782b79373e4aa94ddd488a84f33f69d40279) | ✔️ |
 | 01 / 21 / 24 | 012124f | Fixed Aite Product | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/e025f70aaec46a5e1a85d262d58f67069275ec77) | ✔️ |
+| 01 / 22 / 24 | 012224a | updated product page for mobile | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/3854c6216983157b24d4e3b57037040c6508a2d1) | ✔️ |
+| 01 / 23 / 24 | 012324a | Finished Mobile Product Page | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/1ac35b2633604415d5719e7cca29ffef0de7fea5) | ✔️ |
+| 01 / 23 / 24 | 012324b | Added JotForm | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/23aa51e20d303979a9ae23ffb699ac674b738cc9) | ✔️ |
+| 01 / 23 / 24 | 012324c | fixed pre order link | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/9415f06eaafe6244f918f235380adf67bd1cd414) | ✔️ |
 <!---
 | * | * | * | * | * | * | * |
 -->
