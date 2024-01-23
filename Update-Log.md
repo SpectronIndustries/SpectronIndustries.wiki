@@ -32,6 +32,7 @@
 | 01 / 23 / 24 | 012324a | Finished Mobile Product Page | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/1ac35b2633604415d5719e7cca29ffef0de7fea5) | ✔️ |
 | 01 / 23 / 24 | 012324b | Added JotForm | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/23aa51e20d303979a9ae23ffb699ac674b738cc9) | ✔️ |
 | 01 / 23 / 24 | 012324c | fixed pre order link | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/9415f06eaafe6244f918f235380adf67bd1cd414) | ✔️ |
+| 01 / 23 / 24 | 012324c | Fixed Images | N4-Studios | * | [🔗](https://github.com/darthluke04/SpectronIndustries/commit/03fdf3e240b190ef7148350c8637dfb24c5d05ad) | ✔️ |
 <!---
 | * | * | * | * | * | * | * |
 -->
